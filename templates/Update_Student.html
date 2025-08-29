@@ -1,0 +1,27 @@
+{% extends 'base.html'%}
+{% block body %}
+<div class="form-container">
+    <h2>Update Student</h2>
+    <form method="POST">
+        <label>Student ID:</label>
+        <input type="text" name="student_id" value="{{ student.student_id }}" required>
+
+        <label>Name:</label>
+        <input type="text" name="name" value="{{ student.name }}" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" value="{{ student.email }}" required>
+
+        <label>Phone:</label>
+        <input type="text" name="phone" value="{{ student.phone }}" required>
+
+        <label>Department:</label>
+        <input type="text" name="department" value="{{ student.department }}" required>
+
+        <label>Enroll Date:</label>
+        <input type="date" name="enroll_date" value="{{ student.enroll_date }}" required>
+
+        <button type="submit" class="btn">💾 Save</button>
+    </form>
+</div>
+{% endblock %}
